@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Blog Pribadi Yuwinda</title>
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin:0;
+            padding:0;
+
+            /* Background Pink */
+            background-color:#ffd6e7;
+
+            /* Motif bunga sederhana */
+            background-image:
+                radial-gradient(circle,#ff69b4 8px,transparent 9px),
+                radial-gradient(circle,#ffb6c1 8px,transparent 9px);
+            background-size:80px 80px;
+            background-position:0 0,40px 40px;
+        }
+
+        header{
+            background-color:#e91e63;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        .menu{
+            background-color:#c2185b;
+            text-align:center;
+            padding:15px;
+        }
+
+        .menu a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        .menu a:hover{
+            color:yellow;
+        }
+
+        .container{
+            width:80%;
+            margin:30px auto;
+            background:white;
+            padding:25px;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            text-align:center;
+            color:#d81b60;
+        }
+
+        .info{
+            background:#fce4ec;
+            border-left:6px solid #e91e63;
+            padding:20px;
+            border-radius:10px;
+            margin-bottom:25px;
+        }
+
+        table{
+            width:100%;
+            margin-top:20px;
+            border-collapse:collapse;
+        }
+
+        table td{
+            padding:12px;
+        }
+
+        input[type=text],
+        input[type=email],
+        textarea{
+            width:100%;
+            padding:10px;
+            border:1px solid #f48fb1;
+            border-radius:8px;
+            box-sizing:border-box;
+            font-size:15px;
+        }
+
+        input[type=text]:focus,
+        input[type=email]:focus,
+        textarea:focus{
+            outline:none;
+            border-color:#e91e63;
+            box-shadow:0 0 8px rgba(233,30,99,0.3);
+        }
+
+        textarea{
+            resize:vertical;
+        }
+
+        input[type=submit]{
+            background-color:#e91e63;
+            color:white;
+            border:none;
+            padding:12px 25px;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:16px;
+            transition:0.3s;
+        }
+
+        input[type=submit]:hover{
+            background-color:#c2185b;
+            transform:scale(1.05);
+        }
+
+        footer{
+            background:#c2185b;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:30px;
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1>Kontak Yuwinda</h1>
+    <p>Hubungi Saya</p>
+</header>
+
+<div class="menu">
+    <a href="index.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="galeri.html">Galeri</a>
+    <a href="kontak.html">Kontak</a>
+</div>
+
+<div class="container">
+
+    <h2>Informasi Kontak</h2>
+
+    <div class="info">
+        <p><strong>👩 Nama :</strong> Yuwinda Sari</p>
+        <p><strong>📍 Alamat :</strong> Halong, Kalimantan Selatan</p>
+        <p><strong>📧 Email :</strong> yuwinda@email.com</p>
+        <p><strong>📱 No. HP :</strong> 08xxxxxxxxxx</p>
+    </div>
+
+    <h2>Formulir Hubungi Saya</h2>
+
+    <form>
+
+        <table>
+
+            <tr>
+                <td>Nama</td>
+                <td>
+                    <input type="text" placeholder="Masukkan nama Anda">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td>
+                    <input type="email" placeholder="Masukkan email Anda">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Pesan</td>
+                <td>
+                    <textarea rows="6" placeholder="Tulis pesan Anda"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" value="Kirim Pesan">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Blog Pribadi Yuwinda | Semua Hak Dilindungi</p>
+</footer>
+
+</body>
+</html>

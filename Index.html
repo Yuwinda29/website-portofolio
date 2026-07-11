@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Pribadi Yuwinda</title>
+
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    padding:0;
+
+    /* Background pink */
+    background-color:#ffd6e7;
+
+    /* Pola bunga sederhana */
+    background-image:
+        radial-gradient(circle,#ff69b4 8px,transparent 9px),
+        radial-gradient(circle,#ffb6c1 8px,transparent 9px);
+    background-size:80px 80px;
+    background-position:0 0,40px 40px;
+}
+
+header{
+    background-color:#e91e63;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.menu{
+    background-color:#c2185b;
+    padding:15px;
+    text-align:center;
+}
+
+.menu h3{
+    color:white;
+    margin-top:0;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:yellow;
+}
+
+.content{
+    width:80%;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+#judul{
+    color:#d81b60;
+    text-align:center;
+}
+
+.highlight{
+    color:#d35400;
+    font-weight:bold;
+}
+
+.informasi{
+    background-color:#f8bbd0;
+    padding:15px;
+    border-radius:8px;
+    margin-top:20px;
+}
+
+.formulir{
+    background-color:#fce4ec;
+    padding:20px;
+    border-radius:8px;
+    margin-top:20px;
+}
+
+input[type=text], select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+input[type=submit]{
+    background-color:#e91e63;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+input[type=submit]:hover{
+    background-color:#ad1457;
+}
+
+footer{
+    background-color:#c2185b;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Blog Pribadi Yuwinda</h1>
+    <p>Kehidupan Sehari-hari</p>
+</header>
+
+<div class="menu">
+    <h3>Menu</h3>
+
+    <a href="index.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="galeri.html">Galeri</a>
+    <a href="kontak.html">Kontak</a>
+</div>
+
+<div class="content">
+
+    <h2 id="judul">Profil Blogger</h2>
+
+    <p>
+        <strong>Yuwinda Sari</strong> lahir di Halong, 29 Juni 1994.
+    </p>
+
+    <p>
+        Yuwinda Sari merupakan
+        <span class="highlight">Ibu dari satu orang anak</span>,
+        <span class="highlight">Pegawai Kontrak di Dinas Perpustakaan</span>,
+        dan
+        <span class="highlight">Mahasiswa Universitas Sapta Mandiri</span>.
+    </p>
+
+    <div class="informasi">
+        <h3>Informasi</h3>
+        <p>
+            Tag <b>div</b> digunakan sebagai wadah (container) untuk
+            mengelompokkan beberapa elemen HTML sehingga lebih mudah
+            diatur menggunakan CSS.
+        </p>
+    </div>
+
+    <div class="formulir">
+        <h3>Pendaftaran Tulisan</h3>
+
+        <form>
+            <label>Nama</label>
+            <input type="text" placeholder="Masukkan nama">
+
+            <label>Judul Tulisan</label>
+            <select>
+                <option>Gaya Hidup</option>
+                <option>Curahan Hati</option>
+                <option>Liburan</option>
+            </select>
+
+            <input type="submit" value="Daftar">
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Blog Pribadi Yuwinda | Dibuat dengan HTML & CSS</p>
+</footer>
+
+</body>
+</html>
